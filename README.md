@@ -1,4 +1,4 @@
-# 🏆 30 — My Achievements
+# 🏆  My Achievements
 
 ### 🎯 I Hunt | 🔍 I Find | 🏆 I Achieve
 
